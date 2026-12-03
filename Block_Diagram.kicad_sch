@@ -1,0 +1,262 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b459b902-c9d9-4678-a0df-4c5dff41eef5")
+	(paper "A4")
+	(lib_symbols)
+	(text "RST"
+		(exclude_from_sim no)
+		(at 43.688 97.282 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "0140db9b-3309-4a51-9e18-8826bc3de4b7")
+	)
+	(text "BOOT"
+		(exclude_from_sim no)
+		(at 41.656 76.2 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "3e07c86b-e6ba-4a5a-8af7-1f2f6c6ebefc")
+	)
+	(text "GPIO PINS"
+		(exclude_from_sim no)
+		(at 194.564 108.458 0)
+		(effects
+			(font
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+			)
+		)
+		(uuid "44f09be7-b75b-481c-b9d3-38d7502b6b7a")
+	)
+	(text "Crystal"
+		(exclude_from_sim no)
+		(at 118.364 130.302 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "47a7ada0-b873-4e3d-9086-4b03dccd8a05")
+	)
+	(text "LDO"
+		(exclude_from_sim no)
+		(at 137.668 36.068 0)
+		(effects
+			(font
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+			)
+		)
+		(uuid "4f10885c-d71c-4f1a-968b-5545cffb2fc0")
+	)
+	(text "EN"
+		(exclude_from_sim no)
+		(at 75.946 93.472 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "4f255a7e-a9ea-42ab-abf8-ee5ca882906a")
+	)
+	(text "GPIO/JTAG/UART"
+		(exclude_from_sim no)
+		(at 153.924 104.648 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "79a873c6-7997-4dac-a9df-fbb11c80c063")
+	)
+	(text "3.3V"
+		(exclude_from_sim no)
+		(at 174.498 32.512 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "bb02c4a5-fa4a-4328-8520-833da845451f")
+	)
+	(text "GPIO 8"
+		(exclude_from_sim no)
+		(at 74.422 73.152 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "bc4b7fe1-e081-45e7-8d66-a194a87d95f6")
+	)
+	(text "ESP32-C3"
+		(exclude_from_sim no)
+		(at 122.936 77.724 0)
+		(effects
+			(font
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+			)
+		)
+		(uuid "db88f06b-d694-42db-b164-f887839c976e")
+	)
+	(text "5V Protection Circuitry"
+		(exclude_from_sim no)
+		(at 99.568 32.766 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "f6774242-3776-45e8-a699-4f6a8b0c59a9")
+	)
+	(text_box "USB-C"
+		(exclude_from_sim no)
+		(at 31.75 30.48 0)
+		(size 38.1 12.1207)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "16542e8c-5821-4e19-9c2f-cc8f45b0dd1f")
+	)
+	(polyline
+		(pts
+			(xy 158.75 76.2) (xy 198.12 76.2)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "0fc479ec-ca14-4852-b868-25a3e0858c46")
+	)
+	(polyline
+		(pts
+			(xy 139.7 107.95) (xy 167.64 107.95)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "237144b6-6330-4a08-bc4d-dcb6ab4e3a2e")
+	)
+	(polyline
+		(pts
+			(xy 139.7 82.55) (xy 139.7 107.95)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "3e4149c8-3eee-4e54-a4a2-6f667a279f0f")
+	)
+	(polyline
+		(pts
+			(xy 77.47 36.83) (xy 124.46 36.83)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "5410bb1b-827b-4d55-b2ef-a548c01cda42")
+	)
+	(polyline
+		(pts
+			(xy 198.12 35.56) (xy 198.12 76.2)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "8515a979-8df4-47c6-9df6-0382c67ed6eb")
+	)
+	(polyline
+		(pts
+			(xy 118.11 85.09) (xy 118.11 120.65)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "8db18c0c-ed03-43a0-98cf-d094dcf5f452")
+	)
+	(polyline
+		(pts
+			(xy 58.42 96.52) (xy 101.6 96.52)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "ab525a26-b05c-40a8-8acb-4d6a84243954")
+	)
+	(polyline
+		(pts
+			(xy 55.88 76.2) (xy 93.98 76.2)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "c2d877d1-5961-49b5-9689-448562f95034")
+	)
+	(polyline
+		(pts
+			(xy 154.94 35.56) (xy 198.12 35.56)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "d46ffc20-9cb2-47e1-8d5c-570c3b8bd779")
+	)
+	(polyline
+		(pts
+			(xy 101.6 82.55) (xy 101.6 96.52)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "f2e36d81-9b49-494f-94af-57faacb71bcc")
+	)
+)

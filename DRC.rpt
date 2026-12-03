@@ -1,0 +1,250 @@
+** Drc report for esp32.kicad_pcb **
+** Created on 2026-11-30T06:00:53 **
+** Report includes: Errors, Warnings **
+
+** Found 60 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(128.6900 mm, 157.5200 mm): Pad B12 [GND] of J1 on F.Cu
+    @(129.0000 mm, 158.5950 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(135.0900 mm, 157.5200 mm): Pad B1 [GND] of J1 on F.Cu
+    @(134.7800 mm, 158.5950 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(135.0900 mm, 157.5200 mm): Pad A12 [GND] of J1 on F.Cu
+    @(134.7800 mm, 158.5950 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(128.6900 mm, 157.5200 mm): Pad A1 [GND] of J1 on F.Cu
+    @(129.0000 mm, 158.5950 mm): NPTH pad of J1
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(128.8756 mm, 135.7244 mm): Track [GPIO_26] on B.Cu, length 0.1759 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(127.2277 mm, 135.7244 mm): Track [GPIO_26] on B.Cu, length 1.6479 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(128.8756 mm, 136.3744 mm): Track [GPIO_25] on B.Cu, length 0.1759 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(127.7476 mm, 136.3744 mm): Track [GPIO_25] on B.Cu, length 1.1280 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(128.8893 mm, 138.9607 mm): Track [GPIO_21] on B.Cu, length 1.1416 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(129.0000 mm, 138.8500 mm): Track [GPIO_21] on B.Cu, length 0.1566 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(140.8900 mm, 121.8000 mm): Track [GPIO_3] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(139.8446 mm, 121.8000 mm): Track [GPIO_3] on F.Cu, length 0.2249 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(140.8900 mm, 127.8000 mm): Track [RXD] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(139.8446 mm, 127.8000 mm): Track [RXD] on F.Cu, length 0.2532 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(123.3900 mm, 123.3000 mm): Track [GPIO_6] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.6619 mm, 123.3000 mm): Track [GPIO_6] on F.Cu, length 0.8921 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.4354 mm, 123.3000 mm): Track [GPIO_6] on F.Cu, length 0.2265 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(123.3900 mm, 121.8000 mm): Track [GPIO_5] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(127.8078 mm, 121.8000 mm): Track [GPIO_5] on F.Cu, length 0.4445 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.4354 mm, 121.8000 mm): Track [GPIO_5] on F.Cu, length 3.3724 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(123.3900 mm, 120.3000 mm): Track [GPIO_4] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(127.4419 mm, 120.3000 mm): Track [GPIO_4] on F.Cu, length 1.7058 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.4354 mm, 120.3000 mm): Track [GPIO_4] on F.Cu, length 3.0065 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(129.6231 mm, 152.0000 mm): Track [Net-(U2-EN)] on F.Cu, length 0.6040 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(129.0881 mm, 152.0000 mm): Track [Net-(U2-EN)] on F.Cu, length 0.5350 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(130.8008 mm, 152.5758 mm): Track [Net-(U2-EN)] on F.Cu, length 0.4585 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(130.0502 mm, 152.5758 mm): Track [Net-(U2-EN)] on F.Cu, length 0.7506 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(140.8900 mm, 124.8000 mm): Track [USB_D-] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(141.9354 mm, 124.8000 mm): Track [USB_D-] on F.Cu, length 0.2077 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(140.8900 mm, 123.3000 mm): Track [USB_D+] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(139.8446 mm, 123.3000 mm): Track [USB_D+] on F.Cu, length 0.2217 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(133.1898 mm, 153.5258 mm): Track [/ESP32-C3/D+] on F.Cu, length 0.7429 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(134.1478 mm, 153.5258 mm): Track [/ESP32-C3/D+] on F.Cu, length 0.9580 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(132.6486 mm, 156.8606 mm): Track [/ESP32-C3/D+] on F.Cu, length 0.0086 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(132.6645 mm, 156.8447 mm): Track [/ESP32-C3/D+] on F.Cu, length 0.0225 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(123.3900 mm, 127.8000 mm): Track [GPIO_9] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.4354 mm, 127.8000 mm): Track [GPIO_9] on F.Cu, length 0.2328 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(123.3900 mm, 118.8000 mm): Track [EN] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.4354 mm, 118.8000 mm): Track [EN] on F.Cu, length 9.1561 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(140.8900 mm, 120.3000 mm): Track [GPIO_2] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(139.6197 mm, 120.5249 mm): Track [GPIO_2] on F.Cu, length 0.3181 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(139.6197 mm, 120.5265 mm): Track [GPIO_2] on F.Cu, length 0.0016 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(140.8900 mm, 118.8000 mm): Track [Net-(U3-GPIO1/ADC1_CH1/XTAL_32K_N)] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(139.8446 mm, 118.8000 mm): Track [Net-(U3-GPIO1/ADC1_CH1/XTAL_32K_N)] on F.Cu, length 0.2265 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(123.3900 mm, 117.3000 mm): Track [+3V3] on F.Cu, length 1.0454 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(124.4354 mm, 117.3000 mm): Track [+3V3] on F.Cu, length 0.2249 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(143.1026 mm, 145.9488 mm): Track [GND] on F.Cu, length 0.2281 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(144.9625 mm, 145.9488 mm): Track [GND] on F.Cu, length 1.8599 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(142.2814 mm, 146.1289 mm): Track [GND] on F.Cu, length 0.0239 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1874 mm)
+    Rule: netclass 'Default'; error
+    @(142.7821 mm, 145.6282 mm): Track [GND] on F.Cu, length 0.7081 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(129.2475 mm, 123.4830 mm): Track [GND] on B.Cu, length 6.0141 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(125.8000 mm, 139.6000 mm): Track [Net-(MT1-VDD)] on B.Cu, length 1.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(124.8000 mm, 139.6000 mm): Track [Net-(MT1-VDD)] on F.Cu, length 1.5625 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(129.6000 mm, 141.8000 mm): Track [Net-(MT1-VDD)] on B.Cu, length 0.8485 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(115.0000 mm, 138.8000 mm): Track [Net-(MT1-VDDIO)] on F.Cu, length 2.4000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(115.2000 mm, 141.4000 mm): Track [Net-(MT1-VDDIO)] on F.Cu, length 1.1625 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(154.8000 mm, 127.0000 mm): Track [+5V] on F.Cu, length 30.6000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(154.4000 mm, 158.0000 mm): Track [GND] on F.Cu, length 2.8284 mm
+[lib_footprint_mismatch]: Footprint 'ESP32-C3-WROOM-02' does not match copy in library 'RF_Module'
+    Local override; warning
+    @(132.1400 mm, 123.3000 mm): Footprint U3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6400 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.0625 mm, 136.4375 mm): Reference field of MT1
+
+** Found 12 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4625 mm, 135.6375 mm): Track [+3V3] on F.Cu, length 3.3000 mm
+    @(141.2000 mm, 137.6000 mm): Track [+3V3] on F.Cu, length 1.4000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.0000 mm, 141.4000 mm): Track [GND] on F.Cu, length 1.9625 mm
+    @(126.8750 mm, 143.4000 mm): Track [GND] on F.Cu, length 1.6971 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.2475 mm, 123.4830 mm): Track [GND] on B.Cu, length 6.0141 mm
+    @(130.6000 mm, 118.2000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.3982 mm, 133.0349 mm): Track [GND] on B.Cu, length 2.7084 mm
+    @(131.9625 mm, 137.4625 mm): Track [GND] on F.Cu, length 0.4375 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.7250 mm, 140.1500 mm): Pad 12 [GND] of U4 on B.Cu
+    @(132.4000 mm, 138.0000 mm): Track [GND] on F.Cu, length 4.8083 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(154.0800 mm, 163.1800 mm): Pad 3 [GND] of D4 on F.Cu
+    @(154.4000 mm, 158.0000 mm): Track [GND] on F.Cu, length 2.8284 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.7929 mm, 153.7900 mm): Track [+5V] on F.Cu, length 0.8900 mm
+    @(154.8000 mm, 127.0000 mm): Track [+5V] on F.Cu, length 30.6000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.3900 mm, 126.3000 mm): Pad 7 [GPIO_8] of U3 on F.Cu
+    @(147.0000 mm, 144.4000 mm): Pad 2 [GPIO_8] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 147.2000 mm): PTH pad 9 [GPIO_14] of J5
+    @(134.7250 mm, 136.9000 mm): Pad 7 [GPIO_14] of U4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 139.5800 mm): PTH pad 6 [GPIO_17] of J5
+    @(134.7250 mm, 138.8500 mm): Pad 10 [GPIO_17] of U4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 138.8000 mm): Track [Net-(MT1-VDDIO)] on F.Cu, length 2.4000 mm
+    @(115.2000 mm, 141.4000 mm): Track [Net-(MT1-VDDIO)] on F.Cu, length 1.1625 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.8000 mm, 139.6000 mm): Track [Net-(MT1-VDD)] on F.Cu, length 1.5625 mm
+    @(125.8000 mm, 139.6000 mm): Track [Net-(MT1-VDD)] on B.Cu, length 1.0000 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
